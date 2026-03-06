@@ -1,0 +1,52 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* caixa central */
+.container{
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* nome */
+h1{
+    text-align: center;
+    color: #e057a3;
+}
+
+/* frase abaixo do nome */
+.subtitulo{
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* títulos */
+h2{
+    color: #e057a3;
+    
+    border-bottom: 2px solid #f3d9e8;
+    padding-bottom: 5px;
+}
+
+/* texto */
+p{
+    line-height: 1.6;
+}
+
+/* link */
+a{
+    color: #e057a3;
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
